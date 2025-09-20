@@ -1,12 +1,46 @@
-# React + Vite
+# Meme Generator 🎭
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Meme Generator built with **React**.  
+Users can enter custom text (top & bottom) and generate memes instantly.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Generate random meme images  
+- Add custom top and bottom text  
+- Instant preview of your meme  
+- Clean and simple UI  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🖼️ Demo
+![Meme Generator Screenshot](./public/screenshot.png)
+
+---
+
+## 🛠️ Tech Stack
+- **React** (Frontend)
+- **JavaScript (ES6+)**
+- **CSS** for styling
+
+---
+
+## 📦 Installation
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/meme-generator.git
+
+
+2. Navigate into Project Folder:
+    ```bash 
+    cd meme-generator
+
+
+3. Install Dependencies
+    ```bash
+    npm install
+
+4. Run the app
+    ```
+    npm start
